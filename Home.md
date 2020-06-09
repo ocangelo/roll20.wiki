@@ -12,7 +12,7 @@ We use the standard 5e sheet, but it should be really easy to adapt it to other 
 * i tried to make everything configurable so that if you don't like a setting you should be able to easily change it
 
 # Usage
-With a token selected both the GM and the player that controls that token can run !ws to be presented with a list of all available shapes, just click on an entry to trigger the shapeshift (the GM will have an additional "edit" shown on top as a shortcut).
+With a token selected both the GM and the player that controls that token can run **!ws** to be presented with a list of all available shapes, just click on an entry to trigger the shapeshift (the GM will have an additional "edit" shown on top as a shortcut).
 
 Here is an example with the before an after clicking on the "Tiger" button
 
@@ -37,13 +37,10 @@ There is a limitation on using images directly from the marketplace, whenever yo
 
 If you fail to do so the script should recognize it and tell you to reupload the avatar.
 
-
-
 # Known Issues
 * after shapeshifting you need to reselect your token to refresh the values in the token bars
 * if you do not reselect your token after you shapeshift and you shapeshift again into your base form, for some reason the default token image cannot be found and the PC Avatar will be used instead; interestingly enough, if you don't select/touch anything and you trigger the shapeshift into base form once again then the token image is correctly applied...
 * cannot copy a shapeshifted token, when pasting it becomes an empty token for some reason... 
-
 
 # Wishlist
 Things i would like to add in future if i have time:
@@ -54,37 +51,27 @@ Things i would like to add in future if i have time:
 
 # Help
 
-the first time you run it, or if you run !ws without anything selected in future, you should see the configuration menu
+the first time you run it, or if you run **!ws** without anything selected in future, you should see the configuration menu
 
-**NOTE**: Clicking on "Reset Config" will also delete all your shapeshifters.
+**NOTE**: Clicking on "**Reset Config**" will also delete all your shapeshifters.
 
-
-
-
-
-
+[[https://github.com/ocangelo/roll20/blob/master/images/4-config.JPG|alt=4config]]
 
 the Edit Shifter brings you to this menu where you can add shifters simply by clicking on their tokens (targeting), it will recognize if you are adding a PC or an NPC:
 
+[[https://github.com/ocangelo/roll20/blob/master/images/5-config.JPG|alt=5config]]
 
+Editing a shifter you can assign a different token name to it, change which character (base shape) it's linked to, and then you have a list of available shapes that you can add from drop downs (that will show either all PCs or all NPCs), or you can do a **mass import from a folder (more on this later)**
 
+**IMPORTANT**: right now i am using the token names to find shifters when they try to shapeshift, if you change it in your game you will have to edit it in the shifter settings
 
-
-Editing a shifter you can assign a different token name to it, change which character (base shape) it's linked to, and then you have a list of available shapes that you can add from drop downs (that will show either all PCs or all NPCs), or you can do a mass import from a folder (more on this later)
-
-IMPORTANT: right now i am using the token names to find shifters when they try to shapeshift, if you change it in your game you will have to edit it in the shifter settings
-
-
-
-
+[[https://github.com/ocangelo/roll20/blob/master/images/6-editShifter.JPG|alt=6-editShifter]]
 
 each shape has an optional "simple name" and a character associated to it, the simple name will be the one displayed on the list of available shapes when shapeshifting, if they match changing the character will automatically change the name as well.
 
 here you can also override the size of the target shape if you want to (it will show you a drop down with normal/large/huge/gargantuan options)
 
-
-
-
+[[https://github.com/ocangelo/roll20/blob/master/images/7-editShape.JPG|alt=7-editShape]]
 
 ## Import Shape from Folder:
 
@@ -105,6 +92,7 @@ So in the screenshot below i had initially all the monsters duplicated with the 
 
 In future i can just run the same thing on the "flying" or "swimming" folder i already have prepared and they will get access to all those shapes
 
+[[https://github.com/ocangelo/roll20/blob/master/images/8-importFolder.JPG|alt=8-importFolder]]
 
 
 
