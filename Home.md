@@ -16,6 +16,8 @@ With a token selected both the GM and the player that controls that token can ru
 
 Here is an example with the before an after clicking on the "Tiger" button
 
+![](images/1-usage.jpg)
+
 [[images/1-usage.JPG]]
 [[images/2-usage.JPG]]
 [[images/3-usage.JPG]]
