@@ -16,6 +16,8 @@ With a token selected both the GM and the player that controls that token can ru
 
 Here is an example with the before an after clicking on the "Tiger" button
 
+[[https://github.com/ocangelo/roll20/blob/master/images/1-usage.JPG|alt=1usage]]
+
 ![1-usage](images/1-usage.JPG)
 
 # Install
