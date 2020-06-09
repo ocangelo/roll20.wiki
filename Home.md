@@ -1,1 +1,1 @@
-check the WildShape page
+check the [WildShape](https://github.com/ocangelo/roll20/wiki/WildShape) page
