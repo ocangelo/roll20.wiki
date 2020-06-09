@@ -24,8 +24,6 @@ Here is an example with the before an after clicking on the "Tiger" button
 # Install
 First of all, I put all my utils (some i wrote, some i copied and modified from around here) in a separate file which you need to add to your API before the WildShape script, you can find it here: https://github.com/ocangelo/roll20/blob/master/WildHelpers.js
 
-
-
 After that you can copy the main script from here: https://github.com/ocangelo/roll20/blob/master/WildShape.js
 
 
@@ -33,29 +31,27 @@ After that you can copy the main script from here: https://github.com/ocangelo/r
 # Notes
 There is a limitation on using images directly from the marketplace, whenever you want to use an npc/pc as a target shape please:
 
-make a copy of the character
-download its avatar 
-re-add the image to the library
-set the image from the library as the copied character avatar
+* make a copy of the character
+* download its avatar 
+* re-add the image to the library
+* set the image from the library as the copied character avatar
+
 If you fail to do so the script should recognize it and tell you to reupload the avatar.
 
 
 
 # Known Issues
-after shapeshifting you need to reselect your token to refresh the values in the token bars
-question: is there an API i can use to force a refresh/selection of the token?
-if you do not reselect your token after you shapeshift and you shapeshift again into your base form, for some reason the default token image cannot be found and the PC Avatar will be used instead; interestingly enough, if you don't select/touch anything and you trigger the shapeshift into base form once again then the token image is correctly applied...
-no idea why this is happening
-cannot copy a shapeshifted token, when pasting it becomes an empty token for some reason... 
-no idea why this is happening
+* after shapeshifting you need to reselect your token to refresh the values in the token bars
+* if you do not reselect your token after you shapeshift and you shapeshift again into your base form, for some reason the default token image cannot be found and the PC Avatar will be used instead; interestingly enough, if you don't select/touch anything and you trigger the shapeshift into base form once again then the token image is correctly applied...
+* cannot copy a shapeshifted token, when pasting it becomes an empty token for some reason... 
 
 
 # Wishlist
 Things i would like to add in future if i have time:
-some sor categorization to the shape list, maybe player-created so they can split/organize the list shown when they try to shapeshift in any way they want (right now it's alphabetical)
-see if i can copy saves/skills/proficiencies from druids to npcs
-adding some sort of json import/export for shifters and/or shape lists
-add an automatic "duplicate & rename pc/npc" when adding new shapes
+* some sort of categorization to the shape list, maybe player-created so they can split/organize the list shown when they try to shapeshift in any way they want (right now it's alphabetical)
+* see if i can copy saves/skills/proficiencies from druids to npcs
+* adding some sort of json import/export for shifters and/or shape lists
+* add an automatic "duplicate & rename pc/npc" when adding new shapes
 
 # Help
 
