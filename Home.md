@@ -15,9 +15,7 @@ We use the standard 5e sheet, but it should be really easy to adapt it to other 
 With a token selected both the GM and the player that controls that token can run !ws to be presented with a list of all available shapes, just click on an entry to trigger the shapeshift (the GM will have an additional "edit" shown on top as a shortcut).
 
 Here is an example with the before an after clicking on the "Tiger" button
-
-![](images/1-usage.jpg)
-
+![test](images/1-usage.JPG)
 [[images/1-usage.JPG]]
 [[images/2-usage.JPG]]
 [[images/3-usage.JPG]]
