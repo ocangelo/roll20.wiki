@@ -41,7 +41,7 @@ If you fail to do so the script should recognize it and tell you to reupload the
 
 
 
-### Known Issues
+# Known Issues
 after shapeshifting you need to reselect your token to refresh the values in the token bars
 question: is there an API i can use to force a refresh/selection of the token?
 if you do not reselect your token after you shapeshift and you shapeshift again into your base form, for some reason the default token image cannot be found and the PC Avatar will be used instead; interestingly enough, if you don't select/touch anything and you trigger the shapeshift into base form once again then the token image is correctly applied...
@@ -50,18 +50,18 @@ cannot copy a shapeshifted token, when pasting it becomes an empty token for som
 no idea why this is happening
 
 
-Wishlist
+# Wishlist
 Things i would like to add in future if i have time:
 some sor categorization to the shape list, maybe player-created so they can split/organize the list shown when they try to shapeshift in any way they want (right now it's alphabetical)
 see if i can copy saves/skills/proficiencies from druids to npcs
 adding some sort of json import/export for shifters and/or shape lists
 add an automatic "duplicate & rename pc/npc" when adding new shapes
 
-Help
+# Help
 
 the first time you run it, or if you run !ws without anything selected in future, you should see the configuration menu
 
-NOTE: Clicking on "Reset Config" will also delete all your shapeshifters.
+**NOTE**: Clicking on "Reset Config" will also delete all your shapeshifters.
 
 
 
@@ -91,7 +91,7 @@ here you can also override the size of the target shape if you want to (it will 
 
 
 
-Import Shape from Folder:
+## Import Shape from Folder:
 
 Now, something that i wanted to avoid was to add shapes one by one for my druid, so i created a way to import ALL shapes from a given folder.
 
@@ -99,11 +99,11 @@ You can do that by clicking on the "Import Shapes from Folder" in the "edit shif
 
 you will be prompted with:
 
-a folder name (e.g. "lbpyp/wild shape/flying", is not case sensitive and you can use either \ or / to separate your path)
-if you want to include characters found in subfolders (e.g. yes)
-if you want to remove a prefix (e.g. "Copy of " that is automatically added when you duplicate a character)
-if you want to add a new prefix (e.g. "Zana - ", i like to add the character name so i can easily find their shapes)
-if you want to add the prefix to the "simple name" (e.g. "no", this way the list shown to the player and in the config will just have the shape name, like "eagle" while pointing to the character "zana - eagle")
+* a folder name (e.g. "lbpyp/wild shape/flying", is not case sensitive and you can use either \ or / to separate your path)
+* if you want to include characters found in subfolders (e.g. yes)
+* if you want to remove a prefix (e.g. "Copy of " that is automatically added when you duplicate a character)
+* if you want to add a new prefix (e.g. "Zana - ", i like to add the character name so i can easily find their shapes)
+* if you want to add the prefix to the "simple name" (e.g. "no", this way the list shown to the player and in the config will just have the shape name, like "eagle" while pointing to the character "zana - eagle")
 
 
 So in the screenshot below i had initially all the monsters duplicated with the "copy of " in front of them, i clicked on the import button and all shapes were renamed, added to my shapeshifter list, and also added to my player journal.
