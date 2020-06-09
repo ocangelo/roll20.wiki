@@ -25,8 +25,6 @@ First of all, I put all my utils (some i wrote, some i copied and modified from 
 
 After that you can copy the main script from here: https://github.com/ocangelo/roll20/blob/master/WildShape.js
 
-
-
 # Notes
 There is a limitation on using images directly from the marketplace, whenever you want to use an npc/pc as a target shape please:
 
@@ -51,9 +49,10 @@ Things i would like to add in future if i have time:
 
 # Help
 
-the first time you run it, or if you run **!ws** without anything selected in future, you should see the configuration menu
+the first time you run it, or if you run **!ws** without anything selected in future, you should see the configuration menu.
+Here you can setup which values you want associated to which bars on the token (if any, HP **MUST** to be assigned to one bar), and the attributes on PCs/NPCs used to read/write those values
 
-**NOTE**: Clicking on "**Reset Config**" will also delete all your shapeshifters.
+**NOTE**: Clicking on "**Reset**" will also delete all your shapeshifters.
 
 [[https://github.com/ocangelo/roll20/blob/master/images/4-config.JPG|alt=4config]]
 
