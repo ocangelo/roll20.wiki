@@ -16,9 +16,9 @@ With a token selected both the GM and the player that controls that token can ru
 
 Here is an example with the before an after clicking on the "Tiger" button
 
-[[1-usage.jpg]]
-[[2-usage.jpg]]
-[[3-usage.jpg]]
+[[images/1-usage.jpg]]
+[[images/2-usage.jpg]]
+[[images/3-usage.jpg]]
 
 # Install
 First of all, I put all my utils (some i wrote, some i copied and modified from around here) in a separate file which you need to add to your API before the WildShape script, you can find it here: https://github.com/ocangelo/roll20/blob/master/WildHelpers.js
