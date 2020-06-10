@@ -37,7 +37,6 @@ If you fail to do so the script should recognize it and tell you to reupload the
 
 # Known Issues
 * after shapeshifting you need to reselect your token to refresh the values in the token bars
-* if you do not reselect your token after you shapeshift and you shapeshift again into your base form, for some reason the default token image cannot be found and the PC Avatar will be used instead; interestingly enough, if you don't select/touch anything and you trigger the shapeshift into base form once again then the token image is correctly applied...
 * cannot copy a shapeshifted token, when pasting it becomes an empty token for some reason... 
 
 # Wishlist
