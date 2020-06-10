@@ -28,14 +28,19 @@ First of all, I put all my utils (some i wrote, some i copied and modified from 
 After that you can copy the main script from here: https://github.com/ocangelo/roll20/blob/master/WildShape.js
 
 # Notes
-There is a limitation on using images directly from the marketplace, whenever you want to use an npc/pc as a target shape please:
+**IMPORTANT** You should always make copies of the characters for your target shapes, one for each ShapeShifter that will be able to transform into that shape, as attributes and other settings on the characters might be changed when they transform.
 
-* make a copy of the character
-* download its avatar 
-* re-add the image to the library
-* set the image from the library as the copied character avatar
+For instance if you have 2 PCs and 1 NPC being able to shift into a "Giant Toad", you will want to have three separate copies of the "Giant Toad" character, one for each PC and one for the NPC.
 
-If you fail to do so the script should recognize it and tell you to reupload the avatar.
+**IMPORTANT** There is a limitation on using images directly from the marketplace, whenever you want to use a monster from the monster manual (or similar external resource in your compendium) you will need to:
+
+* make a duplicate of your monster, let's say "Black Dragon" which will create a new character called "Copy of Black Dragon"
+* open up the "Copy of Black Dragon" character sheet
+* save the avatar image on your PC (e.g. open the avatar image -> right click -> save as)
+* upload that file to the library
+* change the avatar on the "Copy of Black Dragon" character sheet to the file you uploaded to the library
+
+If you fail to upload a new image the script should recognize it and tell you to reupload the avatar.
 
 # Known Issues
 * after shapeshifting you need to reselect your token to refresh the values in the token bars
