@@ -8,8 +8,10 @@ We use the standard 5e sheet, but it should be really easy to adapt it to other 
 * automatically change the token size
 * automatically set hp/ac/speed on bar1/2/3 when you shapeshift
 * automatically show journal entries to players for all their shapes
+* automatically change roll settings on NPC sheet (when transforming from a PC) to never whisper, toggle advantage, don't autoroll damage
 * shapes can be mass imported from a journal folder
-* i tried to make everything configurable so that if you don't like a setting you should be able to easily change it
+
+* i've tried to make most things configurable so that if you don't like a setting you should be able to easily change it
 
 # Usage
 With a token selected both the GM and the player that controls that token can run **!ws** to be presented with a list of all available shapes, just click on an entry to trigger the shapeshift (the GM will have an additional "edit" shown on top as a shortcut).
