@@ -16,7 +16,7 @@ We use the standard 5e sheet, but it should be really easy to adapt it to other 
 # Usage
 With a token selected both the GM and the player that controls that token can run **!ws** to be presented with a list of all available shapes, just click on an entry to trigger the shapeshift (the GM will have an additional "edit" shown on top as a shortcut).
 
-Here is an example with the before an after clicking on the "Tiger" button
+Here is an example with the before an after clicking on the "Tiger" button, with the sheet that you get by ALT+Double Clicking on the token
 
 [[https://github.com/ocangelo/roll20/blob/master/images/1-usage.JPG|alt=1usage]]
 [[https://github.com/ocangelo/roll20/blob/master/images/2-usage.JPG|alt=2usage]]
@@ -32,7 +32,7 @@ After that you can copy the main script from here: https://github.com/ocangelo/r
 
 For instance if you have 2 PCs and 1 NPC being able to shift into a "Giant Toad", you will want to have three separate copies of the "Giant Toad" character, one for each PC and one for the NPC.
 
-**IMPORTANT** There is a limitation on using images directly from the marketplace, whenever you want to use a monster from the monster manual (or similar external resource in your compendium) you will need to:
+**IMPORTANT** There is a limitation on using images directly from the marketplace, whenever you want to use a monster from the Monster Manual (or similar external resource in your compendium) you will need to:
 
 * make a duplicate of your monster, let's say "Black Dragon" which will create a new character called "Copy of Black Dragon"
 * open up the "Copy of Black Dragon" character sheet
