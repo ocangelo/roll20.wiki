@@ -75,9 +75,9 @@ here you can also override the size of the target shape if you want to (it will 
 
 [[https://github.com/ocangelo/roll20/blob/master/images/7-editShape.JPG|alt=7-editShape]]
 
-## Import Shape from Folder:
+## Import Shapes from Folder:
 
-Now, something that i wanted to avoid was to add shapes one by one for my druid, so i created a way to import ALL shapes from a given folder.
+Something that i wanted to avoid was to add shapes one by one for my druid, so i created a way to import ALL shapes from a given folder.
 
 You can do that by clicking on the "Import Shapes from Folder" in the "edit shifter" menu, my workflow was to duplicate a bunch of monsters and organize them in different folders
 
