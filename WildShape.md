@@ -7,6 +7,7 @@ We use the standard 5e sheet, but it should be really easy to adapt it to other 
 * automatically copy INT/WIS/CHA attributes for druids to NPCs
 * automatically change the token size
 * automatically set hp/ac/speed on bar1/2/3 when you shapeshift
+* automatically setup senses (e.g. light, vision) from darkvision/blindsight info on NPCs, or setup senses values per shape
 * automatically show journal entries to players for all their shapes
 * automatically change roll settings on NPC sheet (when transforming from a PC) to never whisper, toggle advantage, don't autoroll damage
 * shapes can be mass imported from a journal folder
